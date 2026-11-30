@@ -1,0 +1,64 @@
+# Windows 2000 palette: classic console (cmd.exe) for terminals,
+# navy #2258A8 accents, gray #C0C0C0 chrome.
+
+mode = "dark"
+
+accent = "#2258A8"
+selection = "#2258A8"
+muted = "#808080"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#404040"
+
+foreground = "#C0C0C0"
+dark_foreground = "#808080"
+light_foreground = "#D4D0C8"
+bright_foreground = "#FFFFFF"
+
+cursor = "#C0C0C0"
+
+selection_foreground = "#FFFFFF"
+selection_background = "#2258A8"
+
+active_border_color = "#16468E"
+active_tab_background = "#2258A8"
+
+hyprland_active_border = "rgba(16468Eff) rgba(B4D5F2ff) 0deg"
+hyprland_inactive_border = "rgb(808080)"
+
+red = "#800000"
+yellow = "#808000"
+orange = "#808000"
+green = "#008000"
+cyan = "#008080"
+blue = "#2258A8"
+magenta = "#800080"
+brown = "#808000"
+
+bright_red = "#FF0000"
+bright_yellow = "#FFFF00"
+bright_green = "#00FF00"
+bright_cyan = "#00FFFF"
+bright_blue = "#5B8FCB"
+bright_magenta = "#FF00FF"
+
+# Classic 16-color VGA / Windows console palette
+color0 = "#000000"
+color1 = "#800000"
+color2 = "#008000"
+color3 = "#808000"
+color4 = "#2258A8"
+color5 = "#800080"
+color6 = "#008080"
+color7 = "#C0C0C0"
+
+color8 = "#808080"
+color9 = "#FF0000"
+color10 = "#00FF00"
+color11 = "#FFFF00"
+color12 = "#5B8FCB"
+color13 = "#FF00FF"
+color14 = "#00FFFF"
+color15 = "#FFFFFF"

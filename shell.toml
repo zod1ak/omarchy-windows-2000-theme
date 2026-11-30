@@ -1,0 +1,148 @@
+# Omarchy shell surfaces for Windows 2000.
+# Classic gray chrome (#C0C0C0), navy title accents (#2258A8 / #0A246A),
+# pale-yellow tooltips, flat squares — no rounding, no translucency.
+
+[bar]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+active = "#FF0000"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(16468Eff) rgba(B4D5F2ff) 0deg"
+active-border-foreground = "#FFFFFF"
+
+[controls]
+normal-color = "#808080"
+normal-fill-alpha = 0.0
+normal-border-width = 1
+normal-border-alpha = 1.0
+
+hover-cursor-color = "#2258A8"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.5
+
+focus-color = "#000000"
+focus-fill-alpha = 0.0
+focus-border-width = 1
+focus-border-alpha = 0.7
+
+selected-color = "#2258A8"
+selected-fill-alpha = 1.0
+selected-border-width = 1
+selected-border-alpha = 1.0
+
+pressed-color = "#404040"
+pressed-fill-alpha = 0.15
+selection-color = "#2258A8"
+selection-fill-alpha = 1.0
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+xs = 2
+md = 4
+control-padding-y = 4
+panel-padding = 8
+
+[font]
+base-size = 12
+heading = 16
+icon-large = 18
+
+[popups]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+border = "#808080"
+border-alpha = 1.0
+border-width = 2
+
+[tooltip]
+background = "#FFFFE1"
+background-alpha = 1.0
+text = "#000000"
+border = "#000000"
+border-alpha = 1.0
+border-width = 1
+
+[notifications]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+border = "#808080"
+border-alpha = 1.0
+border-width = 2
+countdown = "#800000"
+
+[launcher]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+border = "#808080"
+border-alpha = 1.0
+border-width = 2
+scrim = "#3A6EA5"
+scrim-alpha = 0.0
+selected-background = "#2258A8"
+selected-background-alpha = 1.0
+selected-text = "#FFFFFF"
+selected-border = "#2258A8"
+selected-border-alpha = 1.0
+selected-border-width = 1
+
+[menu]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+border = "#808080"
+border-alpha = 1.0
+border-width = 2
+scrim = "#3A6EA5"
+scrim-alpha = 0.0
+selected-background = "#2258A8"
+selected-background-alpha = 1.0
+selected-text = "#FFFFFF"
+selected-border = "#2258A8"
+selected-border-alpha = 1.0
+selected-border-width = 1
+
+[polkit]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+text-error = "#FF0000"
+border = "#808080"
+border-error = "#FF0000"
+border-alpha = 1.0
+border-width = 2
+scrim = "#000000"
+scrim-alpha = 0.25
+accent = "#2258A8"
+
+[lock]
+background = "#C0C0C0"
+background-alpha = 1.0
+text = "#000000"
+placeholder = "#808080CC"
+text-error = "#FF0000"
+border = "#808080"
+border-active = "rgba(16468Eff) rgba(B4D5F2ff) 0deg"
+border-error = "#FF0000"
+border-alpha = 1.0
+border-width = 2
+selection = "#2258A8"
+selection-alpha = 1.0
+
+[image-picker]
+scrim = "#3A6EA5"
+scrim-alpha = 0.4
+text = "#FFFFFF"
+selected-border = "#B4D5F2"
+selected-border-alpha = 1.0
+unselected-border = "#808080"
+unselected-border-alpha = 1.0
