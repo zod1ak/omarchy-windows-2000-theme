@@ -11,7 +11,7 @@ and the unmistakable title-bar gradient.
 | Terminal | The cmd.exe console: black background, 16-color VGA palette |
 | Bar, menus, launcher | Gray `#C0C0C0` chrome, black text, navy `#2258A8` selection |
 | Window borders | 3px, sharp corners (rounding 0), no gaps, `#16468E → #B4D5F2` title gradient |
-| Desktop | Flat `#3A6EA5`, like a fresh Windows 2000 install |
+| Desktop | Classic Windows 2000 wallpaper |
 | Tooltips | Pale yellow `#FFFFE1` with a black border, like the original |
 | Notifications | Gray, square (no rounding) |
 | Lock screen | Windows 2000 logon-style card with a navy border |
